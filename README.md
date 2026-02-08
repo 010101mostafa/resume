@@ -121,7 +121,7 @@
 
     <h6>Tools & Platforms</h6>
     <ul>
-        <li><strong>Cloud & DevOps</strong>: Cloud-Native Apps, CI/CD, Jenkins, Docker, Kubernetes</li>
+        <li><strong>Cloud & DevOps</strong>: Cloud-Native Apps, CI/CD, Jenkins, Docker, Kubernetes, Jira</li>
         <li><strong>Soft Skills</strong>: Teamwork, Time Management, Leadership, Creativity, Attention
             to Detail, Adaptability</li>
         <li><strong>Design</strong>: Photoshop, Illustrator</li>
@@ -322,6 +322,7 @@
             <tr>
                 <td>Cloud-Native Apps</td>
                 <td>DevOps</td>
+                <td>Jira</td>
                 <td>Linux</td>
                 <td>Photoshop</td>
                 <td>Illustrator</td>

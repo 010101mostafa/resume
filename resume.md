@@ -64,7 +64,7 @@
 
 ### Tools & Platforms
 
-- **Cloud & DevOps**: Cloud-Native Apps, CI/CD, Jenkins, Docker, Kubernetes
+- **Cloud & DevOps**: Cloud-Native Apps, CI/CD, Jenkins, Docker, Kubernetes, Jira
 - **Soft Skills**: Teamwork, Time Management, Leadership, Creativity, Attention to Detail, Adaptability
 - **Design**: Photoshop, Illustrator
 
@@ -169,7 +169,7 @@ Algorithms, OOP (Object-Oriented Programming), Data Structures, C++, Java
 Git, GitHub, SVN
 
 #### **Other Skills**  
-Cloud-Native Apps, DevOps, Linux, Photoshop, Illustrator
+Cloud-Native Apps, DevOps, Jira, Linux, Photoshop, Illustrator
 <style>
     table {
         width: 100%;
